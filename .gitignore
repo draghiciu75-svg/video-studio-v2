@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+output/
+assets/audio/
+assets/backgrounds/
+__pycache__/
+*.pyc
+make_video.py.bak
